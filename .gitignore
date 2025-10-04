@@ -1,0 +1,16 @@
+# Ignore virtual environment
+venv/
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore generated output
+output/
+recording.mp4
+run_log.txt
+
+# Ignore temporary files
+*.tmp
+*.tmp.wav
+.DS_Store
+Thumbs.db
